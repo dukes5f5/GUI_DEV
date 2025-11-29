@@ -1,0 +1,3 @@
+in main spec is where we set a lot of the pysintaller stupp like app name logo and hide console
+
+copilot conversation 11/23/2025 "Cross platform..."
